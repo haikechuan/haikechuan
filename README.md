@@ -7,6 +7,20 @@
 </p>
 
 <details open>
+  <summary align="center"><h2>🧑‍💻 About Me</h2></summary>
+  <p align="center">
+    CS &amp; AI student and indie builder focused on <b>Multi-Agent Routing</b>, <b>MCP Tooling</b>, and <b>ML / AI Systems</b>.<br/>
+    CS/AI 方向学生 &amp; 独立开发者，专注<b>多 Agent 调度</b>、<b>MCP 工具链</b>与<b>机器学习 / AI 系统</b>实践。
+  </p>
+  <ul>
+    <li>🔭 <b>Building</b> <a href="https://github.com/haikechuan/RouteLab"><b>RouteLab</b></a> — local, zero-dependency multi-agent routing plugin for Codex, Antigravity &amp; DeepSeek.</li>
+    <li>🧠 <b>Exploring</b> ML &amp; AI Systems — PyTorch, quota-aware agent orchestration, and practical developer tooling.</li>
+    <li>🌱 <b>Learning</b> <a href="https://github.com/haikechuan/selfadvance_from-0-to-100"><b>selfadvance_from-0-to-100</b></a> — documenting my CS &amp; engineering journey from 0 to 100.</li>
+    <li>💬 <b>Connect</b> — welcome to open an Issue or discuss ideas on any of my repositories!</li>
+  </ul>
+</details>
+
+<details open>
   <summary align="center"><h2>🚀 Project Spotlight</h2></summary>
   <p align="center">
     <a href="https://github.com/haikechuan/RouteLab/tags">
@@ -45,9 +59,9 @@
 
 | Property | Data |
 | :--- | :--- |
-| **Languages & Runtime** | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![Shell / CLI](https://img.shields.io/badge/-Shell%20%2F%20CLI-444444?style=flat-square&logo=gnubash&logoColor=white) |
-| **Domain Knowledge** | ![AI Agents](https://img.shields.io/badge/-AI%20Agents-01D277?style=flat-square) ![Multi-Agent Routing](https://img.shields.io/badge/-Multi--Agent%20Routing-F85D7F?style=flat-square) ![Computer Science](https://img.shields.io/badge/-Computer%20Science-FAB040?style=flat-square) ![Local-First Systems](https://img.shields.io/badge/-Local--First%20Systems-4C8CBF?style=flat-square) ![Software Engineering](https://img.shields.io/badge/-Software%20Engineering-FF6600?style=flat-square) |
-| **AI & Agent Ecosystem** | ![MCP](https://img.shields.io/badge/-MCP-1F222E?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Codex](https://img.shields.io/badge/-Codex-10A37F?style=flat-square) ![Antigravity](https://img.shields.io/badge/-Antigravity-4285F4?style=flat-square) ![DeepSeek](https://img.shields.io/badge/-DeepSeek-4D6BFE?style=flat-square) ![Ollama](https://img.shields.io/badge/-Ollama-181717?style=flat-square&logo=ollama&logoColor=white) ![LM Studio](https://img.shields.io/badge/-LM%20Studio-5E5CE6?style=flat-square) |
+| **Languages & Runtime** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![Shell / CLI](https://img.shields.io/badge/-Shell%20%2F%20CLI-444444?style=flat-square&logo=gnubash&logoColor=white) |
+| **Domain Knowledge** | ![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-01D277?style=flat-square) ![AI Agents](https://img.shields.io/badge/-AI%20Agents-2EA043?style=flat-square) ![Multi-Agent Routing](https://img.shields.io/badge/-Multi--Agent%20Routing-F85D7F?style=flat-square) ![Computer Science](https://img.shields.io/badge/-Computer%20Science-FAB040?style=flat-square) ![Local-First Systems](https://img.shields.io/badge/-Local--First%20Systems-4C8CBF?style=flat-square) ![Software Engineering](https://img.shields.io/badge/-Software%20Engineering-FF6600?style=flat-square) |
+| **ML & Agent Ecosystem** | ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![MCP](https://img.shields.io/badge/-MCP-1F222E?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Codex](https://img.shields.io/badge/-Codex-10A37F?style=flat-square) ![Antigravity](https://img.shields.io/badge/-Antigravity-4285F4?style=flat-square) ![DeepSeek](https://img.shields.io/badge/-DeepSeek-4D6BFE?style=flat-square) ![Ollama](https://img.shields.io/badge/-Ollama-181717?style=flat-square&logo=ollama&logoColor=white) ![LM Studio](https://img.shields.io/badge/-LM%20Studio-5E5CE6?style=flat-square) |
 | **Tools & CI / CD** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Markdown](https://img.shields.io/badge/-Markdown-2088FF?style=flat-square&logo=markdown&logoColor=white) ![JSON](https://img.shields.io/badge/-JSON-444444?style=flat-square&logo=json&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square) |
 
 </details>
